@@ -65,7 +65,7 @@ This repo is the free version. The full kit adds everything you'd otherwise buil
 
 👉 **[Get the full kit on Gumroad](https://yoyogomaa.gumroad.com/l/uvyfd)**
 
-Building for Arabic-speaking users? The RTL part is harder than it looks. I wrote up the gotchas here: _link to the Dev.to article_.
+Building for Arabic-speaking users? The RTL part is harder than it looks. I wrote up the gotchas here: [How to handle RTL in Expo apps (2026)](https://dev.to/yossif_gomaa_dcd6cd8bf27c/how-to-handle-rtl-in-expo-apps-2026-arabic-layout-without-the-surprises-5c4i).
 
 ## License
 
